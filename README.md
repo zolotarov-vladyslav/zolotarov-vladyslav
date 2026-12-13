@@ -14,7 +14,7 @@ Linux server administration · AWS · HTML / CSS / JavaScript · PHP · SQL · R
 
 ### Right now
 
-Running pre-launch research with KU Leuven Brussels students - willingness to pay, and which channels actually reach them - before opening Mentora to a first cohort.
+Studying for my MBA at KU Leuven while Mentora is in pre-launch, ahead of opening to a first cohort of students.
 
 ---
 
